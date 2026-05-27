@@ -1,0 +1,168 @@
+@import '@radix-ui/themes/styles.css';
+@import 'features/toast/toast.css';
+
+/* TT Hoves Pro Font */
+@font-face {
+	font-family: 'TT Hoves Pro';
+	src: url('/fonts/TT_Hoves_Pro_Light.woff') format('woff');
+	font-weight: 300;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'TT Hoves Pro';
+	src: url('/fonts/TT_Hoves_Pro_Regular.woff') format('woff');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'TT Hoves Pro';
+	src: url('/fonts/TT_Hoves_Pro_Medium.woff') format('woff');
+	font-weight: 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+:root,
+.radix-themes {
+	--default-font-family: 'TT Hoves Pro', sans-serif;
+}
+
+/* 1. Use a more intuitive box-sizing model. */
+*,
+::before,
+::after {
+	box-sizing: border-box;
+	/* 2. Remove default borders from all elements */
+	border-width: 0;
+	border-style: solid;
+	font-size: 14px;
+}
+
+/* 3. Allow percentage-based heights in the application */
+html {
+	line-height: 1.5; /* Tailwind default line-height */
+	-webkit-text-size-adjust: 100%; /* Prevent font scaling in landscape on iOS */
+	-moz-tab-size: 4;
+	tab-size: 4;
+}
+
+/* 4. Remove default margin from the body */
+body {
+	margin: 0;
+	line-height: inherit;
+}
+
+/* 5. Remove margins from all block elements */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+dl,
+dd,
+ol,
+ul,
+figure,
+hr,
+fieldset,
+legend {
+	margin: 0;
+}
+
+/* 6. Remove default styling from headings (sizes and weights) */
+/* In Tailwind, an h1 looks exactly like a p tag until you style it. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+/* 7. Reset lists */
+ol,
+ul {
+	list-style: none;
+	padding: 0;
+}
+
+/* 8. Reset images and other media */
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+	display: block; /* Removes bottom spacing issue */
+	vertical-align: middle;
+}
+
+/* 9. Make images responsive by default */
+img,
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+/* 10. Reset form elements */
+/* These elements usually inherit very little, so we force inheritance */
+button,
+input,
+optgroup,
+select,
+textarea {
+	font-family: inherit;
+	font-size: 100%;
+	font-weight: inherit;
+	line-height: inherit;
+	color: inherit;
+	margin: 0;
+	padding: 0;
+}
+
+/* 11. Remove button styling */
+button,
+[type='button'],
+[type='reset'],
+[type='submit'] {
+	-webkit-appearance: button; /* Fixes mobile Safari */
+	background-image: none;
+}
+
+/* 12. Fix outline consistency */
+:focus {
+	outline: none;
+}
+
+/* 13. Links */
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+@media (pointer: coarse) {
+	.rt-Link:where(:any-link, button):active:not(:focus-visible, [data-state='open']) {
+		outline: none !important;
+		background-color: var(--accent-a3);
+		border-radius: max(var(--radius-2), 4px);
+		transform: scale(0.97);
+	}
+}
+
+.rt-Link {
+	transition:
+		transform 0.1s ease,
+		background-color 0.1s ease;
+}

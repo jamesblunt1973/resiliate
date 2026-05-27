@@ -1,0 +1,36 @@
+.root {
+	min-height: 100vh;
+}
+
+.header {
+	border-bottom: 1px solid var(--gray-5);
+}
+
+.headerTitle {
+	font-size: 1.25rem;
+	line-height: 1.75rem;
+}
+
+.main {
+	flex: 1;
+	background-color: var(--gray-2);
+}
+
+.footer {
+	border-top: 1px solid var(--gray-5);
+}
+
+.lookup {
+	width: 650px;
+	max-width: 100%;
+	border-radius: 9999px;
+	transition: box-shadow 0.25s ease;
+}
+
+.lookup > div {
+	height: 50px !important;
+}
+
+.lookup:hover {
+	box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.12);
+}
